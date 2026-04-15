@@ -1,0 +1,28 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Java build output
+*.class
+*.jar
+*.war
+*.ear
+out/
+build/
+target/
+
+# Runtime / local state
+player_score.txt
+
+# Dependency folders
+node_modules/
+
+# Optional publication exclusions
+*.log
